@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width" , initial-scale="1.0">
+  <title>Cultre Boat | Creative Studio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+  <link rel="stylesheet" href="css folder/style.css">
+</head>
+<body>
+
+   
+  <section class="contact" id="contact">
+
+    <p class="contact-tag">GET IN TOUCH</p>
+    <h1>Let's Create <span>Something Great</span></h1>
+    <p class="contact-text">Have a project in mind? Let's work together.</p>
+
+    <form class="contact-form" id="contact-form">
+      <input type="text" name="user_name" placeholder="Your Name" required>
+      <input type="email" name="user_email" placeholder="Your Email" required>
+      <input type="text" name="subject" placeholder="Your Subject" required>
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="submit-btn">
+        <span class=btn-text>Send Messages</span>
+      </button>
+    </form>
+
+    <p class="success-message" id="success-message"></p>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+  <script>emailjs.init({
+    publicKey: "GPXs7GmHxv5MkntEw"
+  });
+    </script>
+  <script src="js folder/script.js"></script>
+</body>
+</html>
